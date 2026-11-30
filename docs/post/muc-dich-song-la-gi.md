@@ -12,7 +12,11 @@ category:
 ---
 # Mục đích sống là gì  
   
-Theo [Dế Mèn Phiêu Lưu Ký](../../D%E1%BA%BF%20M%C3%A8n%20Phi%C3%AAu%20L%C6%B0u%20K%C3%BD.md), mục đích ở đời là hành động.  
+Tôi tự hỏi mục đích sống của tôi là gì? Mục đích sống của mỗi người là gì? Chắc hẳn trên thế giới 8 tỷ người này thì cũng sẽ có 8 tỷ cái mục đích sống, dù là lớn lao hay nhỏ bé. Nhưng mà liệu ta có thể tìm ra hình mẫu chung của các mục đích sống đó không? Hay nói cách khác, đâu là mục đích sống tối thượng?  
+  
+Tôi đọc và xem, rồi ngẫm nghĩ, đây là một số mục đích sống có thể coi là chung chung (theo nghĩa nào đó).  
+  
+Theo Tô Hoài trong [Dế Mèn Phiêu Lưu Ký](../../D%E1%BA%BF%20M%C3%A8n%20Phi%C3%AAu%20L%C6%B0u%20K%C3%BD.md), mục đích ở đời là hành động.  
   
 Theo [Thế Giới Của Sophie](../../Th%E1%BA%BF%20Gi%E1%BB%9Bi%20C%E1%BB%A7a%20Sophie.md), tự chính mình phải đi tìm câu trả lời cho những câu hỏi "Bạn là ai?", "Cuộc sống bắt nguồn từ đâu?", "Ý nghĩa cuộc sống là gì?"  
   

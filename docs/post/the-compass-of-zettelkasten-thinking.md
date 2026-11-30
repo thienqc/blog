@@ -12,6 +12,7 @@ category:
   - toi-hoc
 ---
 # The Compass of Zettelkasten Thinking  
+## Mở rộng ý tưởng, tạo liên kết  
 - **North:** The Source. Where did it originate.  
 - **West:** What is similar.  
 - **East:** What is opposite.  
@@ -20,6 +21,7 @@ category:
 [How To Take Smart Notes (3 methods no one's talking about) - YouTube](https://www.youtube.com/watch?v=5O46Rqh5zHE&t=284s)  
   
 ![The Compass of Zettelkasten Thinking-1789548225075.webp](../assets/img/The%20Compass%20of%20Zettelkasten%20Thinking-1789548225075.webp)  
+  
   
 [Vicky Zhao & Fei-Ling Tseng: The Compass of Zettelkasten Thinking: Associative Thinking Made Easy - YouTube](https://www.youtube.com/watch?v=-7r9t9T9Aww)  
   
@@ -50,6 +52,8 @@ EAST: TRANSFORMATIVE
 - what is X missing?  
 - what is a disadvantage with X?  
 - what could supercharge X?  
+  
+## Đánh giá ý tưởng, ra quyết định  
   
 [Compass Points_0.pdf (harvard.edu)](https://pz.harvard.edu/sites/default/files/Compass%20Points_0.pdf)  
   
