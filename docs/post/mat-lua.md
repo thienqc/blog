@@ -5,7 +5,6 @@ aliases:
 description:
 tags:
   - hmm
-  - Viet
 URL:
 share: true
 comments: true
@@ -34,8 +33,8 @@ Reset lại chuỗi ngày lạc lõng.
     
 Trạng thái tồn tại chân không.  
   
-![](https://i.imgur.com/oRN3KKQ.png)  
+![|654x654](https://i.imgur.com/oRN3KKQ.png)  
   
 > [!Example] Xem thêm  
-> - [Làm gì cho yếu đời](./lam-gi-cho-yeu-doi.md)  
+> - [Làm gì cho yếu đời](../../lam-gi-cho-yeu-doi.md)  
 > - [Mất cân bằng](./mat-can-bang.md)
