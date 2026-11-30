@@ -13,7 +13,7 @@ category:
 ---
 # 4 UAP  
   
-*Universal Apostolic Preferences = Ưu tiên tông đồ phổ quát* của [Dòng Tên](D%C3%B2ng%20T%C3%AAn.md)  
+*Universal Apostolic Preferences = Ưu tiên tông đồ phổ quát* của Dòng Tên  
   
 ![330x217](../assets/img/4%20UAP-1787016432486.webp)  
   

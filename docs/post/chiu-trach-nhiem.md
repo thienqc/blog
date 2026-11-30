@@ -27,7 +27,7 @@ Vì vậy, để đem lại tác động tích cực cho xã hội, chúng ta c�
 **HÃY SỐNG CÓ TRÁCH NHIỆM HƠN!**  
   
 > [!Example] Xem thêm  
-> - [Be Kind, Be Useful, Be Fearless](./be-kind-be-useful-be-fearless.md)  
+> - Be Kind, Be Useful, Be Fearless  
 > - [Một điểm chung Kim Dung](./mot-diem-chung-trong-truyen-kim-dung.md)  
   
 [^1]: https://vnexpress.net/chu-dau-tu-carina-phan-doi-ket-luan-dieu-tra-hoa-hoan-13-nguoi-chet-3905528.html  

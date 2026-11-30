@@ -5,7 +5,6 @@ aliases:
 description: Lí do có bài viết này
 tags:
   - hmm
-  - Viet
 date: 2023-07-01
 URL: https://thienqc.substack.com/p/why-do-we-need-a-reason-to-do-things
 share: true
@@ -47,4 +46,4 @@ Tóm lại, cần một lý do để làm mọi việc là một điều tự nh
 230701 - trên đường vào SG  
   
 > [!example] Xem thêm  
-> - [Làm cách nào bạn có động lực lâu dài trong chạy bộ?](./lam-cach-nao-ban-co-dong-luc-lau-dai-trong-chay-bo.md)
+> - Làm cách nào bạn có động lực lâu dài trong chạy bộ?

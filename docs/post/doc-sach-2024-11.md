@@ -4,7 +4,6 @@ comments: true
 filename: doc-sach-2024-11
 tags:
   - DocSach
-  - Viet
 date: 2024-11-30
 category:
   - toi-doc

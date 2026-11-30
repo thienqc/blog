@@ -6,7 +6,6 @@ Rating: ⭐⭐⭐
 Total_Pages: 104
 tags:
   - Reading_challenge_RC_2023
-  - Viet
 Type:
   - Book
 share: true
@@ -16,7 +15,7 @@ category:
   - toi-doc
 ---
 # Viết và đọc tiểu thuyết  
-[Author:: [Nhất Linh](Nh%C3%A2%CC%81t%20Linh.md)] - (Publication_Year:: 1961)  
+[Author:: Nhất Linh] - (Publication_Year:: 1961)  
   
 ![Viết và đọc tiểu thuyết-1761044570720.webp](../assets/img/Vi%E1%BA%BFt%20v%C3%A0%20%C4%91%E1%BB%8Dc%20ti%E1%BB%83u%20thuy%E1%BA%BFt-1761044570720.webp)  
   

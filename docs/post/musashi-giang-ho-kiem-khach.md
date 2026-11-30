@@ -6,7 +6,6 @@ aliases:
   - Musashi - giang hồ kiếm khách
 tags:
   - Reading_challenge_RC_2024
-  - Viet
 date: 2024-01-21
 Cover: Musashi - giang hồ kiếm khách-1756563609903.webp
 Rating: ⭐⭐⭐⭐⭐
@@ -19,7 +18,7 @@ category:
 ---
 # Musashi - giang hồ kiếm khách  
   
-[Author::[Eiji Yoshikawa](Eiji%20Yoshikawa.md)] - (Publication_Year:: 1935)  
+[Author::Eiji Yoshikawa] - (Publication_Year:: 1935)  
   
 ![Musashi - giang hồ kiếm khách-1756563609903.webp](../assets/img/Musashi%20-%20giang%20h%E1%BB%93%20ki%E1%BA%BFm%20kh%C3%A1ch-1756563609903.webp)  
   

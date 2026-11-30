@@ -25,7 +25,7 @@ Ví dụ
 Nói chung là biến những thứ nhàm chán thành sân chơi của mình.  
   
   
-> hồi trước đọc trong quyển [Numagician](../../Numagician.md), t cũng tập tành nhìn biển số xe người ta rồi biến số -> hình ảnh -> câu chuyện. Ví dụ, biển số xe của t là 562.33, câu chuyện như sau: một cái phao (56) hình con vịt (2) có con bướm (33) đậu ở trên. Nghe vô tri =)))  
+> hồi trước đọc trong quyển Numagician, t cũng tập tành nhìn biển số xe người ta rồi biến số -> hình ảnh -> câu chuyện. Ví dụ, biển số xe của t là 562.33, câu chuyện như sau: một cái phao (56) hình con vịt (2) có con bướm (33) đậu ở trên. Nghe vô tri =)))  
   
   
 ![](https://i.imgur.com/zqaE0wF.png)  

@@ -10,7 +10,7 @@ date: 2024-05-12
 ---
 # Một ngày làm việc của Chúa Giêsu  
   
-*Bài thu hoạch môn Tìm hiểu [Tin mừng Maccô](../../Tin%20m%E1%BB%ABng%20Macc%C3%B4.md) viết tại Gx. Thiên Thần, [12/05/2024](../../240512.md)*  
+*Bài thu hoạch môn Tìm hiểu Tin mừng Maccô viết tại Gx. Thiên Thần, 12/05/2024*  
   
 **HÌNH ẢNH ĐỨC GIÊSU TRONG TIN MỪNG MÁC-CÔ**  
   
@@ -21,7 +21,7 @@ Mc 1,29-39
 >   
 > *35* Sáng sớm, lúc trời còn tối mịt, Người đã dậy, đi ra một nơi hoang vắng và cầu nguyện ở đó. *36* Ông Si-môn và các bạn kéo nhau đi tìm. *37* Khi gặp Người, các ông thưa: “Mọi người đang tìm Thầy đấy!” *38* Người bảo các ông: “Chúng ta hãy đi nơi khác, đến các làng xã chung quanh, để Thầy còn rao giảng ở đó nữa, vì Thầy ra đi cốt để làm việc đó.” *39* Rồi Người đi khắp miền Ga-li-lê, rao giảng trong các hội đường của họ, và trừ quỷ.  
   
-Trình thuật [Mc 1,29-39](../../Mc%201,29-39.md) đã cho ta thấy một ngày làm việc của Chúa Giêsu diễn ra như thế nào.  
+Trình thuật Mc 1,29-39 đã cho ta thấy một ngày làm việc của Chúa Giêsu diễn ra như thế nào.  
   
 *"Sáng sớm, lúc trời còn tối mịt, Người đã dậy, đi ra một nơi hoang vắng và cầu nguyện ở đó."* Bắt đầu một ngày mới, Ngài đã chọn một nơi thanh vắng để cầu nguyện. Lúc này đây, Ngài dâng lên Chúa Cha một ngày sống, lắng nghe tiếng Chúa Cha dạy bảo và sẵn sàng cho cả một ngày dài đầy gian nan phía trước. Chúa Giêsu đã cho ta thấy để bắt đầu một công việc, một dự án, một chuyện gì đó, chúng ta cần phải cầu nguyện. Cầu nguyện để lắng nghe tiếng Chúa, nói với Chúa những tâm tư và để Chúa dẫn dắt ta. Cầu nguyện là giây phút thân mật chỉ có ta và Chúa, do đó, theo Chúa Giêsu 'gợi ý', ta nên tìm một nơi vắng vẻ, để tâm hồn tĩnh lặng, hầu thân thưa với Chúa cách dễ dàng hơn.  
   

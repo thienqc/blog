@@ -20,7 +20,7 @@ Sau Chúa Phục Sinh, các Tông Đồ cử hành Thánh Thể tại nhà một
   
 Tàn tích cổ nhất của một nhà thờ được tìm thấy tại Syria (khoảng năm 235).[^3]  
   
-Vào thế kỉ IV, những ngôi nhà thờ lớn nhất (Vương cung thánh đường Roma[^4]) được xây bởi hoàng đến Constantino, vd thánh đường Thánh Gioan Lateran ở Rôma[^5]  
+Vào thế kỉ IV, những ngôi nhà thờ lớn nhất (Vương cung thánh đường Roma[^4]) được xây bởi hoàng đến Constantino, ví dụ thánh đường Thánh Gioan Lateran ở Rôma[^5]  
   
 Vào thế kỉ VI, Đại vương cung thánh đường Byzantine Hagia Sophia (Holy Wisdom) [^6] được xây dựng ở thủ đô Constantinople.  
   
@@ -41,9 +41,8 @@ Kiến trúc Gothic Phục Hưng đặc biệt phổ biến ở những vùng đ
   
 Nhà thờ hiện đại sử dụng nhiều kiểu dáng khác nhau. VD thánh đường Lòng Thương Xót Chúa ở Krakow, Ba Lan [^10]  
   
-![](https://i.imgur.com/v2tRat0.png)  
+![|654x1006](https://i.imgur.com/v2tRat0.png)  
   
-[Cac kieu kien truc nha tho.excalidraw](../assets/img/Cac%20kieu%20kien%20truc%20nha%20tho.svg)  
 ## Những nơi chốn trong nhà thờ  
 - Cung thánh: vị trí quan trọng nhất, có khi có hàng rào phân cách nơi giáo dân có thể quỳ để nhận Mình Thánh.  
 - Chính điện: phần rộng nhất, nơi dành cho giáo dân.  

@@ -8,7 +8,6 @@ description:
 tags:
   - Reading_challenge_RC_2022
   - Reading_challenge_RC_2024
-  - Viet
 date: 2024-06-09
 Cover: Thư viện nửa đêm-1760801949551.webp
 Rating: ⭐⭐⭐⭐⭐
@@ -20,7 +19,7 @@ category:
   - toi-doc
 ---
 # Thư viện nửa đêm  
-[Author:: [Matt Haig](Matt%20Haig.md)] - (Publication_Year:: 2020)  
+[Author:: Matt Haig] - (Publication_Year:: 2020)  
   
 ![Thư viện nửa đêm-1760801949551.webp](../assets/img/Th%C6%B0%20vi%E1%BB%87n%20n%E1%BB%ADa%20%C4%91%C3%AAm-1760801949551.webp)  
   
@@ -35,4 +34,4 @@ Mình tin chắc rằng, cho dù hiện tại ban đang cảm thấy cô đơn, 
 Vì vậy, HÃY CAN ĐẢM SỐNG.  
   
 ---  
-Read:: [221018](../../221018.md), [240609](../../240609.md)
+Read:: 221018, 240609

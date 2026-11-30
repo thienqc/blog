@@ -20,7 +20,7 @@ category:
   
 ## Cuộc đời  
   
-Kostka là con trong một gia đình quý tộc, bỏ nhà để đi tu [Dòng Tên](D%C3%B2ng%20T%C3%AAn.md).  
+Kostka là con trong một gia đình quý tộc, bỏ nhà để đi tu Dòng Tên.  
   
 Chín tháng sau ngày vào dòng, cậu lâm trọng bệnh và chết trên giường bệnh sau khi đã khấn lần cuối, lúc mới 17 tuổi.  
   
@@ -35,9 +35,9 @@ Hoán cải anh mình là Phaolo, người đã đuổi theo để ngăn cản e
 >   
 > *Stanislaó Kostka, Journal (Nhật ký), trong: B. Ghezzi, Voices of the saint (Thánh ngôn), Chicago 2000*  
   
-Bí quyết [hạnh phúc](h%E1%BA%A1nh%20ph%C3%BAc.md) là làm những điều mình thực lòng mong muốn, và xả thân vì điều ấy. Tìm kiếm và làm theo thánh ý Chúa trong mọi sự. Chỉ khi đón nhận tình yêu của Chúa Giêsu, bạn mới có thể thoả mãn khát vọng tâm hồn và tìm thấy niềm vui vĩnh cửu.  
+Bí quyết hạnh phúc là làm những điều mình thực lòng mong muốn, và xả thân vì điều ấy. Tìm kiếm và làm theo thánh ý Chúa trong mọi sự. Chỉ khi đón nhận tình yêu của Chúa Giêsu, bạn mới có thể thoả mãn khát vọng tâm hồn và tìm thấy niềm vui vĩnh cửu.  
   
-> "Hãy lấy Chúa làm hạnh phúc của bạn, Người sẽ cho được phỉ chí toại lòng" [Tv 37,4](Tv%2037,4.md)  
+> "Hãy lấy Chúa làm hạnh phúc của bạn, Người sẽ cho được phỉ chí toại lòng" Tv 37,4  
   
   
 [Stanislao Kostka - Mừng sinh nhật anh! - Dòng Tên-Dòng Chúa Giêsu](https://dongten.net/stanislao-kostka-mung-sinh-nhat-anh/)  

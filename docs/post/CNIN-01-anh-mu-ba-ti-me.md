@@ -14,7 +14,7 @@ category:
   
 ![](https://i.imgur.com/67QD2Td.png)  
   
-![Mc 10,46-52](../../Mc%2010,46-52.md)  
+Mc 10,46-52  
   
   
 > "Anh muốn tôi làm gì cho anh?"  

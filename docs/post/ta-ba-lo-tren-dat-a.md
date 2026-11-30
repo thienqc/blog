@@ -6,7 +6,6 @@ Total_Pages: 331
 tags:
   - Phuot
   - Reading_challenge_RC_2023
-  - Viet
 type:
   - Book
 Last_Read: 2023-11-09
@@ -19,7 +18,7 @@ category:
   - toi-doc
 ---
 # Ta ba lô trên đất Á  
-[Author::[Rosie Nguyễn](Rosie%20Nguy%C3%AA%CC%83n.md)] - (Publication_Year:: 2015)  
+[Author::Rosie Nguyễn] - (Publication_Year:: 2015)  
   
 ![Ta ba lô trên đất Á-1756729841671.webp](../assets/img/Ta%20ba%20l%C3%B4%20tr%C3%AAn%20%C4%91%E1%BA%A5t%20%C3%81-1756729841671.webp)  
   
@@ -70,5 +69,5 @@ Mặc dù thông tin đã cũ (2015) nhưng tinh thần chung về "tuổi trẻ
   
   
 > [!Example] Xem thêm  
-> - [John đi tìm Hùng](../../john-di-tim-hung.md)  
+> - John đi tìm Hùng  
 > - [Đường Biên Hạnh Phúc](./duong-bien-hanh-phuc.md)

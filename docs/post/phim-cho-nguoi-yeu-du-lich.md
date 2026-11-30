@@ -14,7 +14,7 @@ Author: trandangdangkhoa
 # PHIM cho người Yêu Du Lịch   
 @trandangdangkhoa  
   
-- ✔ [Into the Wild](../../Into%20the%20wild.md)  
+- ✔ Into the Wild  
 - The Motorcycle Diaries - Nhật Ký Che Guevara  
 - ✔ 3 Idiots  
 - The Darjeeling Limited  

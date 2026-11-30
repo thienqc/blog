@@ -3,7 +3,6 @@ filename: sisyphus-thoi-hien-dai
 tags:
   - Reflection
   - Sisyphus
-  - Viet
 date: 2023-07-07
 URL: https://thienqc.substack.com/p/sisyphus-thoi-hien-ai
 share: true
@@ -31,7 +30,7 @@ Nếu cùng đích cuộc đời là đi tìm ý nghĩa cuộc sống
   
 > [!quote] Quote  
 > "Con hãy tận hưởng những đường vòng nho nhỏ đó hết mình nhé. Vì con sẽ tìm thấy những thứ quan trọng hơn điều con muốn."  
-> ~ Ging nói với Gon trong [Hunter x Hunter](Hunter%20x%20Hunter.md).  
+> ~ Ging nói với Gon trong Hunter x Hunter.  
   
 ### Kết  
 Albert Camus đã viết trong tiểu luận [Thần thoại Sisyphus](./than-thoai-sisyphus.md):  

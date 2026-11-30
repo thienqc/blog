@@ -6,7 +6,6 @@ aliases:
   - Đọc sách -T01.2024
 tags:
   - DocSach
-  - Viet
 date: 2024-01-31
 category:
   - toi-doc

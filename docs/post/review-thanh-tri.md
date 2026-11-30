@@ -5,7 +5,6 @@ aliases:
 tags:
   - Book
   - Reflection
-  - Viet
 date: 2023-07-02
 URL: https://thienqc.substack.com/p/thanh-tri
 share: true
@@ -35,9 +34,9 @@ Bên cạnh đó là một nguyên tắc mà bất kì ai cũng nên có.
 > Abbey hỏi Andrew: "Nguyên tắc của cậu khi hành nghề y là gì?"  
 > "Tôi phải luôn tự nhắc nhở là không bao giờ coi bất cứ điều gì mình học là tuyệt đối chắc chắn."  
   
-[Chủ nghĩa hoài nghi](Ch%E1%BB%A7%20ngh%C4%A9a%20ho%C3%A0i%20nghi.md) không hẳn giúp ta miễn nhiễm mọi sai lầm, nhưng chắc chắn sẽ hạn chế nó, nhất là những sai lầm cố hữu. Đừng cố chấp, những thứ được học ở trường có thể đã "lạc hậu", phải luôn cập nhật kiến thức.  
+Chủ nghĩa hoài nghi không hẳn giúp ta miễn nhiễm mọi sai lầm, nhưng chắc chắn sẽ hạn chế nó, nhất là những sai lầm cố hữu. Đừng cố chấp, những thứ được học ở trường có thể đã "lạc hậu", phải luôn cập nhật kiến thức.  
   
-> - Thầy là bác sĩ tốt nhất hay là bác sĩ giỏi nhất?- Ta phải là bác sĩ hữu ích nhất cho bệnh nhân lúc này.Trích đoạn phim "[Romantic Doctor Teacher Kim](../../Romantic%20Doctor%20Teacher%20Kim.md)"  
+> - Thầy là bác sĩ tốt nhất hay là bác sĩ giỏi nhất?- Ta phải là bác sĩ hữu ích nhất cho bệnh nhân lúc này.Trích đoạn phim "Romantic Doctor Teacher Kim"  
   
 Những phân đoạn trong truyện cũng giúp ta hiểu được phần nào. Cảnh cấp cứu cứu bệnh nhân dưới hầm mỏ, cảnh đỡ đẻ cho sản phụ trong cơn nguy kịch,... Muốn trở thành người bác sĩ như thế phải liên tục thực hành, học hành là việc suốt đời.---"Muốn giàu thì đừng học y!" ~ Hè 12  
   

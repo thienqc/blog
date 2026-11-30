@@ -13,7 +13,6 @@ tags:
   - KhoSach
   - self-study
   - Reading_challenge_RC_2024
-  - Viet
 Type:
   - Book
 Last_Read: 2024-01-23
@@ -22,7 +21,7 @@ comments: true
 date: 2024-01-23
 ---
 # Tôi tự học  
-[Author:: [Nguyễn Duy Cần](../../Nguy%E1%BB%85n%20Duy%20C%E1%BA%A7n.md)] - (Publication_Year:: 1959)  
+[Author:: Nguyễn Duy Cần] - (Publication_Year:: 1959)  
   
 ![Tôi Tự Học-1760714191624.webp](../assets/img/T%C3%B4i%20T%E1%BB%B1%20H%E1%BB%8Dc-1760714191624.webp)  
   
@@ -45,7 +44,7 @@ date: 2024-01-23
   
 ### §2. NHỮNG YẾU TỐ CHÍNH  
 #### a. Học vấn và thời gian  
-- “Đời sống ta có hạn mà sự học hỏi thì vô hạn…” ~ [Trang Tử](../../Trang%20T%E1%BB%AD.md)  
+- “Đời sống ta có hạn mà sự học hỏi thì vô hạn…” ~ Trang Tử  
 - Hạng "dốt kim thời": họ viện lẽ “bể học mênh mông mà thời giờ không có đủ…vậy tốt hơn việc nhà mình mình biết, ghé mắt vào việc nhà kẻ khác để làm gì? Học làm gì, rút cuộc cũng không hiểu biết gì hơn người không học… Socrate há không có nói: “Điều mà ta biết rõ nhất là ta không biết gì cả!” hay sao?”   
 - Hạng chuyên môn: họ quyết định chọn một vài sự hiểu biết nào mà họ thích nhất, rồi bám lấy, ngăn tường đắp luỹ, đem tất cả thời giờ và tâm trí họ để nghiên cứu một cách sâu xa triệt để hơn. Đấy là giải pháp của nhà chuyên môn.  
 - Hạng người “ngụy bác học” hay “ngụy trí thức” lại cũng là nạn nhân của vấn đề nan giải trên đây: cái học thì vô cùng mà thời gian thì có hạn. Họ không chịu dốt, nhưng họ cũng không có đủ can đảm làm nhà chuyên môn. Họ là hạng người “dở dở ương ương”: cái gì cũng biết, nhưng không có cái gì thực biết. Đấy cũng là lối học ở nhà trường đã đào tạo một hạng người “bác học nửa mùa”.  
@@ -83,7 +82,7 @@ date: 2024-01-23
 #### k. Biết tuyển chọn  
 - Sách hay, đoạn hay, câu hay, ý hay  
 - [Commonplace book](./commonplace-book.md)  
-- Nếu bạn chỉ đọc những quyển sách mà mọi người đang đọc thì bạn cũng chỉ nghĩ những gì mọi người đang nghĩ ~ [Haruki Murakami](../../Haruki%20Murakami.md)   
+- Nếu bạn chỉ đọc những quyển sách mà mọi người đang đọc thì bạn cũng chỉ nghĩ những gì mọi người đang nghĩ ~ Haruki Murakami   
   
 ### §3. NHỮNG ĐIỀU KIỆN THUẬN TIỆN  
 #### a. Thời giờ  
@@ -207,7 +206,7 @@ date: 2024-01-23
 	- Người ấy có quyền lợi gì để dối mình hay dối người chăng?  
 - Ta không nên quá tin cậy nơi trí nhớ của ta.  
 	- Sự nguỵ tạo của trí nhớ  
-- PP Phê bình sử học (xem [Thuật tư tưởng](Thu%E1%BA%ADt%20t%C6%B0%20t%C6%B0%E1%BB%9Fng.md))  
+- PP Phê bình sử học (xem Thuật tư tưởng)  
 	- 5.2.a. Phê bình ngoại bộ  
 		- 1. Trước hết, nhà làm sử hay viết sử phải để ý đến sự tìm tài liệu cho đầy đủ.  
 			- Thực-sự là gì? Là những sự có thực xảy ra.  
@@ -282,7 +281,7 @@ Học viết, biết đem ý tưởng của tiếng nói nước này sang qua t
 	- Chân lý là một cái gì duy nhất, bao trùm; khoa học chỉ cắt xén nó ra từng mảnh mún vụn vặt để nghiên cứu riêng về một khía cạnh nào thôi.  
 	- Sứ mạng của Triết học là nhắm vào sự thỏa mãn óc thống quan của con người, tổng hợp lại những gì rời rạc, mâu thuẫn trong đời.  
 - Óc tổng quan thường lại dễ biến thành óc hệ thống, vì vậy chân lý chỉ có một mà học thuyết triết học thì mọc lên như nấm, khiến cho kẻ nào đam mê triết học, đọc triết học miết cũng phải điên đầu. Tâm trí loài người không thể nào nhận được có một sự mâu thuẫn, cái này phủ nhận cái kia, cái kia phủ nhận cái nọ, vì vậy họ tìm đủ cách để hệ thống hóa tư tưởng của họ, chung qui chỉ vì bản tính của loài người như thế: Không thể chấp nhận được luật mâu thuẫn. Và vì thế mà suốt đời vẫn triết luận mãi không thôi.  
-- Xem: [Chương trình học Triết học](Ch%C6%B0%C6%A1ng%20tr%C3%ACnh%20h%E1%BB%8Dc%20Tri%E1%BA%BFt%20h%E1%BB%8Dc.md)  
+- Xem: Chương trình học Triết học  
 	- Tâm lý học  
 	- Luận lý học  
 	- Luân lý học  

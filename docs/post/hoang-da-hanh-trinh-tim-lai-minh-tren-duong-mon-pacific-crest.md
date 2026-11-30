@@ -10,7 +10,6 @@ tags:
   - Phuot
   - Reading_challenge_RC_2023
   - Survival
-  - Viet
 URL: https://www.goodreads.com/book/show/40787020
 Cover: Hoang Dã-1756729692233.webp
 Rating: ⭐⭐⭐⭐⭐
@@ -22,7 +21,7 @@ category:
   - toi-doc
 ---
 # Hoang Dã: Hành trình tìm lại mình trên Đường mòn Pacific Crest  
-[Author::[Cheryl Strayed](Cheryl%20Strayed.md)] - (Publication_Year:: 2012)  
+[Author::Cheryl Strayed] - (Publication_Year:: 2012)  
   
 ![Hoang Dã-1756729692233.webp](../assets/img/Hoang%20D%C3%A3-1756729692233.webp)  
   

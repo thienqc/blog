@@ -27,7 +27,7 @@ Câu nói này làm bà nội khá là sốc, vì trong nhà, bà nội là ngư
 > - Thế Quin có thương ông bà nội không?  
 > - Có, con thương ông bà nội nhất nhà.  
   
-Tới lúc này, nếu ta chỉ dùng con mắt của người lớn thì sẽ không hiểu một đứa nhỏ 3 tuổi muốn nói gì.  [Gia đình](Gia%20%C4%91%C3%ACnh.md) là gì? Tại sao sống cùng một mái nhà lại không phải là gia đình, tại sao người con yêu thương nhất lại không phải là gia đình. Tại sao đứa nhỏ này lại nói tới "màu sắc" ở đây?  
+Tới lúc này, nếu ta chỉ dùng con mắt của người lớn thì sẽ không hiểu một đứa nhỏ 3 tuổi muốn nói gì.  Gia đình là gì? Tại sao sống cùng một mái nhà lại không phải là gia đình, tại sao người con yêu thương nhất lại không phải là gia đình. Tại sao đứa nhỏ này lại nói tới "màu sắc" ở đây?  
   
 > - Thế ba Bi, mẹ Na màu gì?  
 > - Ba Bi là màu vàng, mẹ Na là màu xanh, còn Quin là màu hồng.  

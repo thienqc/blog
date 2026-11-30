@@ -51,7 +51,7 @@ hãy bước vào cuộc hành trình đầy thú vị này._
 ⫘  
   
 > **_"Chỉ khi bạn đọc những cuốn sách mà người khác đang đọc, bạn mới có thể biết được họ đang nghĩ gì."_**    
-> ~[Haruki Murakami](../../Haruki%20Murakami.md), tác giả "_[Biên niên ký chim vặn dây cót](../../Bi%C3%AAn%20Ni%C3%AAn%20K%C3%BD%20Chim%20V%E1%BA%B7n%20D%C3%A2y%20C%C3%B3t.md)"_    
+> ~Haruki Murakami, tác giả "_Biên niên ký chim vặn dây cót"_    
   
 ⫘  
   

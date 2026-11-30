@@ -9,7 +9,6 @@ tags:
   - Reading_challenge_RC_2021
   - Detective
   - favorite
-  - Viet
 Type:
   - Book
 Last_Read: 2021-03-04
@@ -23,7 +22,7 @@ category:
   - toi-doc
 ---
 # Điều Kỳ Diệu Của Tiệm Tạp Hóa Namiya  
-[Author:: [Keigo Higashino](../../Keigo%20Higashino.md)] - (Publication_Year:: 2012)  
+[Author:: Keigo Higashino] - (Publication_Year:: 2012)  
   
 ![Điều Kỳ Diệu Của Tiệm Tạp Hóa Namiya-1764467958645.webp](../assets/img/%C4%90i%E1%BB%81u%20K%E1%BB%B3%20Di%E1%BB%87u%20C%E1%BB%A7a%20Ti%E1%BB%87m%20T%E1%BA%A1p%20H%C3%B3a%20Namiya-1764467958645.webp)  
   

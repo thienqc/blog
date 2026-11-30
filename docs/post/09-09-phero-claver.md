@@ -18,7 +18,7 @@ category:
 ## Cuộc đời  
 Phêrô Claver chào đời ngày 26 tháng 6 năm 1580 tại Verdú, xứ Catalonia, Tây Ban Nha, trong một gia đình khá giả. Ngài theo học tại Đại học Barcelona, và cũng chính tại đây, ngài lần đầu tiếp xúc với các tu sĩ Dòng Tên. Năm 1602, ở tuổi hai mươi, chàng thanh niên Phêrô Claver gia nhập Dòng Tên.  
   
-Năm 1605, khi đang học triết học tại học viện Montesión trên đảo Majorca, Ngài kết thân với một tu huynh gác cổng là Thầy [Alphonsus Rodríguez](Alphonsus%20Rodr%C3%ADguez.md). Chính vị tu huynh ấy đã nhận ra nơi chàng tu sĩ trẻ một khát vọng làm điều gì đó lớn lao cho Thiên Chúa, và khuyên ngài hãy nghĩ đến việc truyền giáo tại Tân Thế Giới.  
+Năm 1605, khi đang học triết học tại học viện Montesión trên đảo Majorca, Ngài kết thân với một tu huynh gác cổng là Thầy Alphonsus Rodríguez. Chính vị tu huynh ấy đã nhận ra nơi chàng tu sĩ trẻ một khát vọng làm điều gì đó lớn lao cho Thiên Chúa, và khuyên ngài hãy nghĩ đến việc truyền giáo tại Tân Thế Giới.  
   
 Phêrô Claver tình nguyện đi truyền giáo. Năm 1610, ngài vượt đại dương đến Cartagena, Colombia. Sau khi hoàn tất chương trình thần học tại Bogotá, ngài được thụ phong linh mục tại Cartagena năm 1616 — và sẽ sống trọn phần đời còn lại tại đó.  
   

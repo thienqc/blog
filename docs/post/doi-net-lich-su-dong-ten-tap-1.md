@@ -17,7 +17,7 @@ category:
   - toi-doc
 ---
 # Đôi nét lịch sử Dòng Tên - Thời kì khai sinh và phát triển  
-[Author::[Hoàng Sóc Sơn, S.J.](Ho%C3%A0ng%20S%C3%B3c%20S%C6%A1n,%20S.J..md)] - (Publication_Year:: 2007)  
+[Author::Hoàng Sóc Sơn, S.J.] - (Publication_Year:: 2007)  
   
 ![Đôi nét lịch sử Dòng Tên - Thời kì khai sinh và phát triển-1764380365497.webp](../assets/img/%C4%90%C3%B4i%20n%C3%A9t%20l%E1%BB%8Bch%20s%E1%BB%AD%20D%C3%B2ng%20T%C3%AAn%20-%20Th%E1%BB%9Di%20k%C3%AC%20khai%20sinh%20v%C3%A0%20ph%C3%A1t%20tri%E1%BB%83n-1764380365497.webp)  
   
@@ -41,9 +41,9 @@ category:
 ## Thời kì phát triển  
 - Thánh Phanxicô Borja  
 - Thánh Phêrô Kanijs  
-	- Thánh [Stanislaô Kostka](../../Stanislaus%20Kostka.md)  
+	- Thánh Stanislaô Kostka  
 - Cha Clauđiô Acquaviva  
-	- Thánh [Aloysius Gonzaga](../../Aloysius%20Gonzaga.md)  
+	- Thánh Aloysius Gonzaga  
 	- Hai chân phước Salès và Saultemouche tử đạo tại Aubena  
 - Trên đất nước Tư Tế Gioan  
 	- Huấn thị của thánh I-nhã gởi các anh em đi sứ vụ  

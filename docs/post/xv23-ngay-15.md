@@ -6,7 +6,6 @@ share: true
 comments: true
 tags:
   - XV23
-  - Viet
 date: 2023-12-16
 description: Một mình ở HN, gặp bạn
 category:
@@ -26,7 +25,7 @@ Chị Khánh: giỏi nhiều thứ nhưng đang không biết muốn làm gì. H
   
 MQ: Có những giúp mình mở cánh cửa để bước vào thế giới mới. Đây là một trong những người bạn đó. Respect.  
   
-Triết lí chú xe ôm [Phúc - Lộc - Thọ](./phuc-loc-tho.md), nhưng làm sao để thoát ra khỏi cái nghèo?  
+Triết lí chú xe ôm Phúc - Lộc - Thọ, nhưng làm sao để thoát ra khỏi cái nghèo?  
   
 [Được học](./duoc-hoc.md)  
   

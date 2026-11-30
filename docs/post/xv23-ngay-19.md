@@ -6,7 +6,6 @@ share: true
 comments: true
 tags:
   - XV23
-  - Viet
 date: 2023-12-20
 description: Trải nghiệm ngủ ở sân bay Nội Bài
 category:

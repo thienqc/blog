@@ -7,7 +7,6 @@ aliases:
 description: Chút suy tư sau chuyến đi cuối năm Ất Tỵ
 tags:
   - MAGIS
-  - Viet
 date: 2026-01-20
 category:
   - toi-cam
@@ -18,7 +17,7 @@ category:
   
 ![Dòng sông chảy qua những cuộc đời-1768916931167.webp](../assets/img/D%C3%B2ng%20s%C3%B4ng%20ch%E1%BA%A3y%20qua%20nh%E1%BB%AFng%20cu%E1%BB%99c%20%C4%91%E1%BB%9Di-1768916931167.webp)  
   
-Trong tác phẩm kinh điển của Norman Maclean, dòng sông không chỉ là một thực thể địa lý: nó là dòng thời gian, là tôn giáo, và là nơi lưu giữ những câu chuyện. Khi gấp lại cuốn sách *"A River Runs Through It"* ([Nơi dòng sông chảy qua](../../N%C6%A1i%20d%C3%B2ng%20s%C3%B4ng%20ch%E1%BA%A3y%20qua.md)), tôi chưa bao giờ nghĩ rằng mình sẽ sớm tìm thấy "dòng sông" của riêng mình trong chuyến đi khám bệnh cuối năm Ất Tỵ cùng nhóm MAGIS. Đó là một hành trình mà ở đó, y khoa không chỉ là thuốc men, mà là một cuộc đối thoại lặng lẽ giữa những thân phận.  
+Trong tác phẩm kinh điển của Norman Maclean, dòng sông không chỉ là một thực thể địa lý: nó là dòng thời gian, là tôn giáo, và là nơi lưu giữ những câu chuyện. Khi gấp lại cuốn sách *"A River Runs Through It"* (Nơi dòng sông chảy qua), tôi chưa bao giờ nghĩ rằng mình sẽ sớm tìm thấy "dòng sông" của riêng mình trong chuyến đi khám bệnh cuối năm Ất Tỵ cùng nhóm MAGIS. Đó là một hành trình mà ở đó, y khoa không chỉ là thuốc men, mà là một cuộc đối thoại lặng lẽ giữa những thân phận.  
   
 ## Sự nhỏ bé của người thầy thuốc  
   

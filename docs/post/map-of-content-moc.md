@@ -51,7 +51,7 @@ Là khi bạn chưa có (hoặc ít) ghi chú, bạn tạo 1 ghi chú tô�
 VD: Bạn muốn xây nhà thì cần một bản phác thảo.  
   
   
-> Nguồn: [MOCs are both active thinking notes and navigational notes - Nick Milo](../../MOCs%20are%20both%20active%20thinking%20notes%20and%20navigational%20notes%20-%20Nick%20Milo.md)  
+> Nguồn: MOCs are both active thinking notes and navigational notes - Nick Milo  
   
 ## Các ví dụ về MOC  
   

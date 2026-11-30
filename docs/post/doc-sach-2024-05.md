@@ -6,7 +6,6 @@ aliases:
   - Đọc sách (2024.05)
 tags:
   - DocSach
-  - Viet
 date: 2024-05-31
 category:
   - toi-doc

@@ -4,7 +4,6 @@ comments: true
 filename: doc-sach-2024-12
 tags:
   - DocSach
-  - Viet
 date: 2024-12-31
 category:
   - toi-doc
@@ -13,15 +12,15 @@ category:
   
 ![](https://i.imgur.com/YxsITX5.png)  
   
-Tháng này mình quay lại đọc trinh thám. 5 quyển lần này toàn là của [Tần Minh](../../T%E1%BA%A7n%20Minh.md) với 2 seri.  
+Tháng này mình quay lại đọc trinh thám. 5 quyển lần này toàn là của Tần Minh với 2 seri.  
   
 ## Seri NGƯỜI GÁC ĐÊM  
   
-[Người gác đêm 3](../../nguoi-gac-dem-3.md) và [Người gác đêm 4](../../nguoi-gac-dem-4.md) hoàn thành seri 4 quyển Người gác đêm.  
+Người gác đêm 3 và Người gác đêm 4 hoàn thành seri 4 quyển Người gác đêm.  
   
 ## Seri PHÁP Y TẦN MINH  
   
-Bộ ba "Chúng sinh" gồm [Vách núi tử thần](../../vach-nui-tu-than.md), [Kẻ lãng quên](../../ke-lang-quen.md) và [Búp bê](../../bup-be.md) nối tiếp 6 quyển về pháp y Tần Minh nổi danh trước đó.  
+Bộ ba "Chúng sinh" gồm Vách núi tử thần, Kẻ lãng quên và Búp bê nối tiếp 6 quyển về pháp y Tần Minh nổi danh trước đó.  
   
 > [!Example] Xem thêm  
 > - [Reading challenge](./reading-challenge.md)  

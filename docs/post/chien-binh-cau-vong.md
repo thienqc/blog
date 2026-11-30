@@ -11,7 +11,6 @@ Total_Pages: 428
 tags:
   - Reading_challenge_RC_2017
   - Reading_challenge_RC_2024
-  - Viet
 Type:
   - Book
 Last_Read: 2024-01-25
@@ -19,7 +18,7 @@ category:
   - toi-doc
 ---
 # Chiến Binh Cầu Vồng  
-[Author:: [Andrea Hirata](Andrea%20Hirata.md)] - (Publication_Year:: 2005)  
+[Author:: Andrea Hirata] - (Publication_Year:: 2005)  
   
 ![Chiến Binh Cầu Vồng-1760504071668.webp](../assets/img/Chi%E1%BA%BFn%20Binh%20C%E1%BA%A7u%20V%E1%BB%93ng-1760504071668.webp)  
   

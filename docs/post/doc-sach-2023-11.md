@@ -6,7 +6,6 @@ share: true
 comments: true
 tags:
   - DocSach
-  - Viet
 date: 2023-11-30
 category:
   - toi-doc
@@ -28,7 +27,7 @@ Với mình, tuy vấn đề vẫn còn đó thôi, nhưng con người mình sa
   
 Một trong những quyển cẩm nang cho phượt thủ đầu tiên của Việt Nam. Roise Nguyễn với tinh thần "tuổi trẻ nên đi khám phá" đã cho mình những thông tin, câu chuyện hay ho về các đất nước Đông Nam Á.   
   
-Sau chuyến đi [Singapore](../../Singapore%20trip%202023.md) đầu tháng, mình cảm thấy nếu chờ tới thời điểm cho đủ tiền, đủ thời gian thì lúc đó có lẽ sức khoẻ đã không còn đủ rồi. Cho nên, nếu được, hãy cố gắng ra nước ngoài một chuyến để mở mang tầm mắt, tiếp xúc thêm được một nền văn hoá mới. Tiền bạc, thời gian cũng chỉ là một vấn đề cỏn con (chắc vậy :v)  
+Sau chuyến đi Singapore đầu tháng, mình cảm thấy nếu chờ tới thời điểm cho đủ tiền, đủ thời gian thì lúc đó có lẽ sức khoẻ đã không còn đủ rồi. Cho nên, nếu được, hãy cố gắng ra nước ngoài một chuyến để mở mang tầm mắt, tiếp xúc thêm được một nền văn hoá mới. Tiền bạc, thời gian cũng chỉ là một vấn đề cỏn con (chắc vậy :v)  
   
 ## [Hoang Dã: Hành trình tìm lại mình trên Đường mòn Pacific Crest](./hoang-da-hanh-trinh-tim-lai-minh-tren-duong-mon-pacific-crest.md)  
   
@@ -40,14 +39,14 @@ Và bạn cũng sẽ không biết tương lai chuyện gì sẽ xảy ra, chuy�
   
 > Lúc này, khi ngồi đây trên chiếc ghế trắng vào ngày kết thúc chuyến đi, tôi chưa biết tất cả những chuyện đó. Tôi không biết mọi thứ trừ một điều, rằng tôi đâu cần phải biết. Rằng tôi chỉ cần tin vào những điều mình làm là đủ. Chỉ cần hiểu ý nghĩa của nó mà không cần phải biết chính xác nó là gì, giống như tất cả những dòng thơ Giấc mơ về một ngôn ngữ chung đã chảy trong tôi hết ngày lẫn đêm. Tôi biết rằng được ngắm nhìn con cá dưới mặt nước kia là đủ. Rằng đó là tất cả. Đó là cuộc đời tôi – giống như tất cả mọi cuộc đời, bí ẩn, thiêng liêng và không thể đổi thay. Gần gũi, hiện hữu, và thuộc về tôi. Hoang dã là thế, cứ mặc đời trôi.  
   
-## [Tôi là một con lừa](../../T%C3%B4i%20l%C3%A0%20m%E1%BB%99t%20con%20l%E1%BB%ABa.md)  
+## Tôi là một con lừa  
   
 Tự nhận mình là con lừa, tác giả Nguyễn Phương Mai đã lên đường với một trái tim trần trụi, làm những việc, đến những nơi mà người khác sẽ nói là ngu ngốc, điên rồ, liều mạng. Nhưng nếu mãi ở trong vòng tròn thoải mái của mình thì bạn sẽ mất đi cơ hội được tận hưởng một cuộc sống đầy màu sắc, tươi đẹp ở ngoài kia!  
   
 > Những thú vui trên dặm trường đi phượt thật dễ làm cho kẻ du hành quên đi mục đích chính của việc lên đường, để học một sàng khôn, chứ không phải để mua một đồ lưu niệm, dù đó là một món đồ lưu niệm có in dòng chữ: “Kẻ điên rồ này với zero kinh nghiệm đã hoàn thành đường abseil cao nhất thế giới 204 mét ở Lesotho.”   
   
 > Không di chuyển bạn sẽ không biết được mình có một cái xích buộc vào chân, và chỉ khi nào bạn di chuyển thì mới biết được mình thực ra đang bị (hoăc tự) bó buộc. Trên thực tế, ai cũng chịu một sự bó buộc nào đó, chỉ có điều người nào ý thức được sẽ cố gắng làm cho sợi xích của mình dài ra hết mức có thể  
-## [Con đường thiên lý](../../Con%20%C4%91%C6%B0%E1%BB%9Dng%20thi%C3%AAn%20l%C3%BD.md)  
+## Con đường thiên lý  
 Người Việt Nam đầu tiên đi qua Mỹ là ai? Bùi Viện? Chính sử nói như thế, nhưng theo những nghiên cứu (được ghi chép lại) thì là cụ Trần Trọng Khiêm sau lấy tên là Lê Kim (điều này cũng không quan trọng gì). Nhưng qua sách, ta có thể thấy được thời kì mà các nhà tri thức trong giai đoạn miền Nam Việt Nam những đó...  
   
 ---  
@@ -61,11 +60,11 @@ Là hành trình của một chàng trai đi tìm cái mình và ý nghĩa cuộ
 > "Dòng sông dạy cho chàng cách lắng nghe, từ bỏ những tham vọng, cám dỗ và cảm nhận sự thật Vô thường. Dòng sông không có thời gian, không có quá khứ, không có tương lai. Dòng sông lúc nào cũng tự làm mới."  
 > ~ Trích bài thầy Nguyễn Tuấn  
   
-## [Thủ Bản Tự Thuật Thánh Ignatius Loyola](../../Th%E1%BB%A7%20B%E1%BA%A3n%20T%E1%BB%B1%20Thu%E1%BA%ADt%20Th%C3%A1nh%20Ignatius%20Loyola.md)  
+## Thủ Bản Tự Thuật Thánh Ignatius Loyola  
   
 Thánh Ignatius Loyola hay còn được gọi là thánh I-nhã, là đáng sáng lập dòng Tên. Những năm tháng đầu tiên, I-nhã là một thanh niên ham mê danh vọng, địa vị. Cho tới biến cố Pamplona, Ngài bị thương ở chân trong một trận chiến ở Pamplona, Ngài phải nằm dưỡng thương, và trong những ngày tháng nằm liệt giường đó, Ngài chỉ được đọc 2 quyển sách là "Cuộc đời của Chúa Giêsu" và "Hạch các Thánh". Và cũng chính trong biến cố này, Ngài có thời gian suy ngẫm về cuộc đời của mình, những rung động tâm hồn, và Ngài biết chính xác con người phải phục vụ cho Chúa. Sau biến cố dó, Ngài được ơn biến đổi. Trong chuyến hành hương về Jerusalem, học hành ở Paris, và sau này là Bề Trên Dòng Tên, Ngài đã để lại cho cuộc đời này "kiệt tác" vĩ đại nhất là [Linh thao](./linh-thao.md).  
   
-## [Năm chiếc bánh và hai con cá](../../N%C4%83m%20chi%E1%BA%BFc%20b%C3%A1nh%20v%C3%A0%20hai%20con%20c%C3%A1.md)  
+## Năm chiếc bánh và hai con cá  
   
 Cuốn hồi kí của Đức Hồng Y Phanxico Savie Nguyễn Văn Thuận  
   
@@ -84,7 +83,7 @@ Còn đầy những quyển sách đã bắt đầu đọc những tháng trư�
 ## [Viết và đọc tiểu thuyết](./viet-va-doc-tieu-thuyet.md)  
   
 Mình thường hay hỏi người khác có thích đọc sách không? Nếu có thì đâu là những quyển sách yêu thích, những quyển sách đọc gần đây, những quyển sách muốn giới thiệu cho người khác... đây cũng là một cách để đoán tính cách đối phương nhỉ =))  
-## [Sài Gòn và Đại dịch](../../S%C3%A0i%20G%C3%B2n%20v%C3%A0%20%C4%90%E1%BA%A1i%20d%E1%BB%8Bch.md)  
+## Sài Gòn và Đại dịch  
   
 COIVD-19 đã qua nhưng khi nhắc lại thì vẫn còn rất nhiều chuyện để nói, SG giãn cách ra sao, công ăn việc làm lúc đó, người thân, di chứng hậu COVID,...  
   

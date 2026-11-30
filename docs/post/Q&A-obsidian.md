@@ -20,9 +20,9 @@ category:
   
 - [Cách mình đồng bộ obsidian giữa các thiết bị](./cach-minh-dong-bo-obsidian-giua-cac-thiet-bi.md)  
 - [Link with alias](./obsidian-aliases.md#Link%20with%20alias)  
-- [Thay đổi font một đoạn text trong Obsidian|](./thay-doi-font-mot-doan-text-trong-obsidian.md)  
-- [Cách xử lí plugin Custom Frame](./cach-xu-li-plugin-custom-frame-khong-dang-nhap-vao-tai-khoan.md)  
+- Thay đổi font một đoạn text trong Obsidian|  
+- Cách xử lí plugin Custom Frame  
 - [Phân biệt line và section](./obsidian-search.md#Phân%20biệt%20line%20và%20section)  
 - [Search khi property là checkbox](./obsidian-search.md#Property%20là%20Checkbox)  
-- [Dataview TASK example](../../dataview-task-example.md)  
-- [Cách ghép các note nhỏ trong Obsidian](./cach-ghep-cac-note-nho-trong-obsidian.md)
+- Dataview TASK example  
+- Cách ghép các note nhỏ trong Obsidian

@@ -36,5 +36,5 @@ Trạng thái tồn tại chân không.
 ![|654x654](https://i.imgur.com/oRN3KKQ.png)  
   
 > [!Example] Xem thêm  
-> - [Làm gì cho yếu đời](../../lam-gi-cho-yeu-doi.md)  
+> - Làm gì cho yếu đời  
 > - [Mất cân bằng](./mat-can-bang.md)

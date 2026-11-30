@@ -6,7 +6,6 @@ share: true
 comments: true
 tags:
   - XV23
-  - Viet
 date: 2023-12-17
 description: Lang thang ở Sapa
 category:

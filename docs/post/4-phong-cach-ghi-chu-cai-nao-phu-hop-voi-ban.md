@@ -8,7 +8,6 @@ tags:
   - PKM
   - obsidian
   - notion
-  - Viet
 share: true
 comments: true
 category:
@@ -41,7 +40,7 @@ Có thể chia cách tổ chức ghi chú thành 4 kiểu: kiểu thủ thư th�
   
 ##### KIỂU NGƯỜI LÀM VƯỜN  
   
-Những người này ưu tiên KẾT NỐI ý tưởng. Những ghi chú sẽ giống như những hạt giống được gieo, trong quá trình chăm sóc khu vườn, những người làm vườn sẽ tỉa tót, kết nối ý tưởng với nhau và thành quả có thể là những cây với nhiều cành lá sum suê. Đây là triết lí của [phương pháp Zettelkasten](ph%C6%B0%C6%A1ng%20pha%CC%81p%20Zettelkasten.md). Những app có thể làm được việc đó: Roam Research, Obsidian, RemNote, Zettelkasten (của Daniel Lüdecke),...  
+Những người này ưu tiên KẾT NỐI ý tưởng. Những ghi chú sẽ giống như những hạt giống được gieo, trong quá trình chăm sóc khu vườn, những người làm vườn sẽ tỉa tót, kết nối ý tưởng với nhau và thành quả có thể là những cây với nhiều cành lá sum suê. Đây là triết lí của phương pháp Zettelkasten. Những app có thể làm được việc đó: Roam Research, Obsidian, RemNote, Zettelkasten (của Daniel Lüdecke),...  
   
 - [Obsidian](https://obsidian.md/): miễn phí, nhiều tuỳ biến, ghi chú dạng markdown, lưu local nên không sợ mất dữ liệu, graph view, nhiều plugin, theme đẹp  
 - [Roam](https://roamresearch.com/): mạnh mẽ trong việc liên kết, nhưng tính phí (15$)  

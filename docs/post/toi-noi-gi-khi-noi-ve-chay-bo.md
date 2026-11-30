@@ -11,7 +11,6 @@ tags:
   - Reading_challenge_RC_2020
   - Reading_challenge_RC_2022
   - favorite
-  - Viet
 Type:
   - Book
 Last_Read: 2022-10-17
@@ -22,7 +21,7 @@ category:
   - toi-doc
 ---
 # Tôi nói gì khi nói về chạy bộ  
-[Author:: [Haruki Murakami](../../Haruki%20Murakami.md)] - (Publication_Year:: 2007)  
+[Author:: Haruki Murakami] - (Publication_Year:: 2007)  
   
 ![Tôi Nói Gì Khi Nói Về Chạy Bộ-1764468816018.webp](../assets/img/T%C3%B4i%20N%C3%B3i%20G%C3%AC%20Khi%20N%C3%B3i%20V%E1%BB%81%20Ch%E1%BA%A1y%20B%E1%BB%99-1764468816018.webp)  
   

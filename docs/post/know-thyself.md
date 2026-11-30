@@ -7,7 +7,6 @@ share: true
 comments: true
 tags:
   - manga
-  - Viet
 date: 2023-10-02
 description: Biết chính mình
 category:

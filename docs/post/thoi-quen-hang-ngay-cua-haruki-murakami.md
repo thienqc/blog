@@ -34,4 +34,4 @@ Lại nhớ có lần mình chạy sớm và gặp được chú Sơn là chân 
 Viết tới đây lại nhớ rằng sinh lí quả tim cũng bóp như thế, luôn có 1 nhát bóp "phụ" để tống hết máu ra khỏi buồng tim.  
   
 > [!Example] Xem thêm  
-> - [Làm cách nào bạn có động lực lâu dài trong chạy bộ?](./lam-cach-nao-ban-co-dong-luc-lau-dai-trong-chay-bo.md)
+> - Làm cách nào bạn có động lực lâu dài trong chạy bộ?

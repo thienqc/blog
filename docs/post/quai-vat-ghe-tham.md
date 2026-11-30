@@ -18,7 +18,7 @@ category:
   - toi-doc
 ---
 # Quái vật ghé thăm  
-[Author:: [Patrick Ness](../../Patrick%20Ness.md)] - (Publication_Year:: 2011)  
+[Author:: Patrick Ness] - (Publication_Year:: 2011)  
   
 ![Quái vật ghé thăm-1764256173607.webp](../assets/img/Qu%C3%A1i%20v%E1%BA%ADt%20gh%C3%A9%20th%C4%83m-1764256173607.webp)  
   

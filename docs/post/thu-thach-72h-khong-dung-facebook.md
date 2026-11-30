@@ -19,7 +19,7 @@ Việc đầu tiên là phải gọi điện về cho mẹ thông báo không d�
   
 > "Việc làm đầu tiên trong ngày sẽ quyết định ngày hôm đó như thế nào." ~ tự chém.  
   
-Đọc "[Vụ án](../../V%E1%BB%A5%20%C3%A1n.md)" - Franz Kafka. Cảm thấy mệt nên xuống coi running man 412. Rồi tiếp tục đọc cho hết chương. Xuống giường nằm và thấy buồn ngủ nên ngồi dậy viết nhật kí này. Cảm thấy thời gian trôi qua chậm quá.  
+Đọc "Vụ án" - Franz Kafka. Cảm thấy mệt nên xuống coi running man 412. Rồi tiếp tục đọc cho hết chương. Xuống giường nằm và thấy buồn ngủ nên ngồi dậy viết nhật kí này. Cảm thấy thời gian trôi qua chậm quá.  
   
 Không Facebook, có thể nói chuyện ở ngoài nhiều hơn. Chơi bài với anh em trong phòng.  
   

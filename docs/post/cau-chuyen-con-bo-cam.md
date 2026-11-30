@@ -8,7 +8,6 @@ date: 2024-05-03
 tags:
   - Reading_challenge_RC_2024
   - SachThiengLieng
-  - Viet
 Cover: Câu Chuyện Con Bò Câm-1760877761786.webp
 Rating: ⭐⭐⭐⭐⭐
 Total_Pages: 90
@@ -20,13 +19,13 @@ category:
 ---
 # Câu chuyện "Con Bò Câm"  
   
-[Author::[Mary Fabyan Windeatt](Mary%20Fabyan%20Windeatt.md)] - (Publication_Year:: 2012)  
+[Author::Mary Fabyan Windeatt] - (Publication_Year:: 2012)  
   
 ![Câu Chuyện Con Bò Câm-1760877761786.webp](../assets/img/C%C3%A2u%20Chuy%E1%BB%87n%20Con%20B%C3%B2%20C%C3%A2m-1760877761786.webp)  
   
 Cuốn sách nhỏ này được viết dưới hình thức tự thuật của chính nhân vật về cuộc đời của mình. Sách kể chuyện dành cho thiếu nhi, nhưng không kém phần hấp dẫn đối với người lớn.  
   
-Đó là câu chuyện về [Tôma Aquinô](../../Thomas-Aquinas.md), với biệt hiệu là “Con bò câm” do các bạn đồng môn gán cho với hàm ý trêu chọc, coi là anh chàng ngố. Nhưng không ai có thể ngờ rằng sẽ đến lúc “Con bò câm” ấy, đúng như tiên báo của thầy Anbêtô, có thể rống lên thật to bằng những suy tư triết học, thần học thật uyên thâm.  
+Đó là câu chuyện về Tôma Aquinô, với biệt hiệu là “Con bò câm” do các bạn đồng môn gán cho với hàm ý trêu chọc, coi là anh chàng ngố. Nhưng không ai có thể ngờ rằng sẽ đến lúc “Con bò câm” ấy, đúng như tiên báo của thầy Anbêtô, có thể rống lên thật to bằng những suy tư triết học, thần học thật uyên thâm.  
   
 Tôma Aquinô là – một tu sĩ Đa Minh thánh thiện – một triết gia, một thần học gia lỗi lạc – một thi nhân sáng tác những bản văn phụng vụ – một thầy dạy tuyệt vời của Giáo hội – và vì thế, được đặt làm quan thầy các trường học Công giáo trên toàn thế giới.  
   

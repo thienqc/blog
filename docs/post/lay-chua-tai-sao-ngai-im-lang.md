@@ -6,7 +6,6 @@ date: 2024-10-10
 tags:
   - Reading_challenge_RC_2024
   - SachThiengLieng
-  - Viet
 Cover: Lạy Chúa - Tại sao Ngài im lặng-1757087431783.webp
 Rating: ⭐⭐⭐⭐⭐
 type:
@@ -17,7 +16,7 @@ category:
   - toi-cam
 ---
 # Lạy Chúa - Tại sao Ngài im lặng  
-[Author::[Giuse Phan Thanh Bình, SDB](Giuse%20Phan%20Thanh%20B%C3%ACnh,%20SDB.md)] - (Publication_Year:: )  
+[Author::Giuse Phan Thanh Bình, SDB] - (Publication_Year:: )  
   
 ![Lạy Chúa - Tại sao Ngài im lặng-1757087431783.webp](../assets/img/L%E1%BA%A1y%20Ch%C3%BAa%20-%20T%E1%BA%A1i%20sao%20Ng%C3%A0i%20im%20l%E1%BA%B7ng-1757087431783.webp)  
   

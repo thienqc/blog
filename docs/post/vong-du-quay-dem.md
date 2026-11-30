@@ -8,7 +8,6 @@ date: 2024-02-17
 tags:
   - Reading_challenge_RC_2024
   - Detective
-  - Viet
 URL: https://www.goodreads.com/book/show/53298537
 description:
 Cover: Vòng đu quay đêm-1764255282117.webp
@@ -21,7 +20,7 @@ category:
   - toi-doc
 ---
 # Vòng đu quay đêm  
-[Author::[Kanae Minato](../../Kanae%20Minato.md)] - (Publication_Year:: 2010)  
+[Author::Kanae Minato] - (Publication_Year:: 2010)  
   
 ![Vòng đu quay đêm-1764255282117.webp](../assets/img/V%C3%B2ng%20%C4%91u%20quay%20%C4%91%C3%AAm-1764255282117.webp)  
   

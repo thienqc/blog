@@ -5,7 +5,6 @@ comments: true
 tags:
   - DIY
   - camp
-  - Viet
 date: 2023-10-25
 category:
   - toi-di
@@ -25,7 +24,7 @@ Sau đây là những loại bùi nhùi mình đã dùng
   
 ❌ Nhược điểm cách này là phải đem theo dầu ăn.  
   
-> Mình dùng trong chuyến đi [Đỉnh La Bàn - camping - 230903](%C4%90%E1%BB%89nh%20La%20B%C3%A0n%20-%20camping%20-%20230903.md)  
+> Mình dùng trong chuyến đi Đỉnh La Bàn - camping - 230903  
   
 ## Bông tẩy trang + sáp nến  
   
@@ -47,7 +46,7 @@ Chuẩn bị ở nhà
 ![](https://i.imgur.com/k4rnDxd.jpg)  
   
   
-> Dùng trong chuyến đi [Lang biang camping - 220729](Lang%20biang%20camping%20-%20220729.md)  
+> Dùng trong chuyến đi Lang biang camping - 220729  
   
   
 ## Giấy + bì nhựa  

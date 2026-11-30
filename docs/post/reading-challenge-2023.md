@@ -3,7 +3,6 @@ share: true
 filename: reading-challenge-2023
 tags:
   - DocSach
-  - Viet
 date: 2023-12-31
 aliases:
   - Reading challenge 2023

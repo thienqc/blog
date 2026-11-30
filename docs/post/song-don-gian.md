@@ -7,7 +7,6 @@ tags:
   - Reading_challenge_RC_2024
   - minimalism
   - KhoSach
-  - Viet
 URL: https://www.goodreads.com/book/show/41438250
 Cover: Sống đơn giản-1760539923128.webp
 Rating: ⭐⭐⭐⭐
@@ -19,7 +18,7 @@ category:
 ---
 # Sống đơn giản  
   
-[Author::[Charles Wagner](Charles%20Wagner.md)] - (Publication_Year:: 1904)  
+[Author::Charles Wagner] - (Publication_Year:: 1904)  
   
 ![Sống đơn giản-1760539923128.webp](../assets/img/S%E1%BB%91ng%20%C4%91%C6%A1n%20gi%E1%BA%A3n-1760539923128.webp)  
   

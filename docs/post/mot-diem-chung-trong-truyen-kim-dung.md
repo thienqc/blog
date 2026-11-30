@@ -12,7 +12,7 @@ category:
 ---
 # Một điểm chung trong truyện Kim Dung  
   
-Các nhân vật của [Kim Dung](../../Kim%20Dung.md) với các màu sắc khác nhau:  
+Các nhân vật của Kim Dung với các màu sắc khác nhau:  
   
 - Hảo hán như Tiêu Phong  
 - Anh hùng như Quách Tĩnh  

@@ -6,7 +6,6 @@ aliases:
   - Tôi không tham gia Reading challenge nữa
 tags:
   - hmm
-  - Viet
 date: 2024-03-06
 category:
   - toi-doc
@@ -21,7 +20,7 @@ Tất nhiên mình vẫn sẽ cập nhật [sách mình đọc](./reading-challe
   
 Khi đưa ra quyết định này, mình cảm thấy đã cởi bỏ một 'xiềng xích' bấy lâu nay :))  
   
-Thuật toán của Goodreads khá hay khi dựa vào đầu sách mình đọc mà gợi ý những quyển sách tương tự. [Hoang Dã: Hành trình tìm lại mình trên Đường mòn Pacific Crest](./hoang-da-hanh-trinh-tim-lai-minh-tren-duong-mon-pacific-crest.md) là một trong những quyển như thế, khi mà mình tìm những dòng sách về chủ đề [phượt](ph%C6%B0%E1%BB%A3t.md).  
+Thuật toán của Goodreads khá hay khi dựa vào đầu sách mình đọc mà gợi ý những quyển sách tương tự. [Hoang Dã: Hành trình tìm lại mình trên Đường mòn Pacific Crest](./hoang-da-hanh-trinh-tim-lai-minh-tren-duong-mon-pacific-crest.md) là một trong những quyển như thế, khi mà mình tìm những dòng sách về chủ đề phượt.  
   
 Tuy nhiên, việc hạn chế người dùng thêm đầu sách (chỉ dành cho tài khoản [Goodreads Librarians](https://help.goodreads.com/s/article/About-Goodreads-Librarians)) có những mặt lợi cũng như hại. Lợi ở chỗ hạn chế được những phiên bản sách rác, lỗi. Hại ở chỗ có những đầu sách hay nhưng ít người đọc nên sẽ khó được đăng lên, vì người đọc cũng ngại nhắn tin cho Librarians (như mình chẳng hạn).  
   
