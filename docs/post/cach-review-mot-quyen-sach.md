@@ -8,11 +8,27 @@ date: 2026-09-16
 tags:
   - Book
 category:
-  - toi-luu
+  - toi-doc
 ---
 # Cách review một quyển sách  
   
-## theo Vũ Đức Phong (group [Người đọc sách](https://www.facebook.com/groups/625230697658922/permalink/762583777256946/))  
+- Soi sáng trí khôn: giúp bạn hiểu một cách rõ ràng và sống động hơn về Chúa, về bản thân hoặc về hành trình đức tin của mình.  
+- Lay động con tim: làm nảy sinh những tâm tình sâu thẳm trong lòng như niềm vui, nỗi buồn, sự bình an, hay cảm giác được an ủi và củng cố  
+- Thúc đẩy ý chí: dẫn bạn đến một quyết tâm hành động cụ thể: khao khát làm một điều tốt hoặc quyết tâm từ bỏ một điều xấu  
+- Đụng chạm đến vết thương: chỉ ra những khiếm khuyết thiêng liêng, tâm lý hay luân lý của bạn, đặt bạn trước một lựa chọn quan trọng: tiếp tục né tránh hay can đảm để Chúa chữa lành  
+- Thách đố giới hạn: gợi lên trong bạn những băn khoăn, thắc mắc, mời gọi bạn bước ra khỏi sự an toàn quen thuộc để sống Lời Chúa một cách triệt để hơn  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+---  
+#### Xem thêm  
+### theo Vũ Đức Phong (group [Người đọc sách](https://www.facebook.com/groups/625230697658922/permalink/762583777256946/))  
   
 1. Nếu có thể, hãy tóm tắt tác phẩm chỉ bằng 1 hoặc 2 câu. (Trong bài review về [Suối nguồn](../../suoi-nguon.md), mình có dùng câu: Câu chuyện về cuộc đấu tranh giữa chủ nghĩa cá nhân và chủ nghĩa tập thể. - đây là mình tóm tắt tác phẩm bằng 1 câu)  
   
@@ -33,8 +49,7 @@ category:
 9. Nếu có thể, hãy thử so sánh tác phẩm với các sách khác trong cùng thời kỳ, hoặc trong cùng lĩnh vực.  
   
 ---  
-  
-## theo Chi Nguyễn ([The Present Writer](https://www.youtube.com/watch?v=IwxyqR1S7ro&t=320s))  
+### theo Chi Nguyễn ([The Present Writer](https://www.youtube.com/watch?v=IwxyqR1S7ro&t=320s))  
   
 - Viết lại những ý tưởng cốt lõi của cuốn sách bằng ngôn ngữ bạn đang học  
 - Ghi chép câu nói hay (Quotes): Trích dẫn lại những câu văn ấn tượng để ghi nhớ cách diễn đạt hay  
