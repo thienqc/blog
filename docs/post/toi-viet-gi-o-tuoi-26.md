@@ -50,7 +50,7 @@ Dù cho vất vả với công việc thế nào, mình vẫn chu toàn bổn ph
   
 ![](https://i.imgur.com/q2VdroX.jpeg)  
   
-Còn một việc còn chưa làm, là món quà sinh nhật tự thưởng cho bản thân, [ngày mai sẽ tiết lộ](./toi-dang-ki-hien-tang.md)!  
+Còn một việc còn chưa làm, là món quà sinh nhật tự thưởng cho bản thân, [ngày mai sẽ tiết lộ](./hien-tang.md)!  
   
   
 > [!Example] Xem thêm   
